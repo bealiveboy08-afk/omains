@@ -5,7 +5,7 @@ import {
   portfolioProjects,
   servicesData,
   startupIdeas,
-} from "./data/omainsData";
+} from "./omainsData";
 
 // Lightweight 60fps Scroll Reveal Wrapper (Zero Lag)
 function Reveal({ children, delay = 0 }) {
