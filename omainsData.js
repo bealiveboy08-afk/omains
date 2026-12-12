@@ -1,3 +1,6 @@
+import ganeshImg from "./GANIjpg.png";
+import rudraxImg from "./RDX.jpg.png";
+
 export const siteConfig = {
   brandName: "OMAINS",
   tagline: "Innovate. Build. Dominate.",
@@ -19,7 +22,7 @@ export const founders = [
     id: 1,
     name: "Ganesh Bhardwaj",
     role: "Founder & CEO",
-    image: "/images/GANIjpg.png",
+    image:  ganeshImg,
     bio: "Visionary tech strategist leading OMAINS. Specializes in full-stack architectures, AI-driven automation, scalable business apps, and turning raw ideas into high-revenue digital brands.",
     skills: ["Product Vision", "AI Systems", "Web Architecture", "Brand Scaling"],
   },
@@ -27,7 +30,7 @@ export const founders = [
     id: 2,
     name: "Rudrax Bhatt",
     role: "COO & Co-Founder",
-    image: "/images/RDX.jpg.png",
+    image: rudraxImg,
     bio: "Operations powerhouse ensuring every website, school portal, and mobile application is delivered with pixel-perfect design, lightning speed, and zero downtime.",
     skills: ["Operations", "UI/UX Strategy", "Client Delivery", "Growth & Marketing"],
   },
