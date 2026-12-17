@@ -43,13 +43,14 @@ export const founders = [
 export const portfolioProjects = [
   {
     id: 1,
-    title: "OMAINS EduCore — Smart School ERP",
+    title: "SAAS - Cafe, restaurent software qr ",
     category: "School Website",
     description:
-      "Complete school management website with online admission forms, student attendance dashboard, fee receipts, exam results, and parent notice board.",
+      "complete saas cafe , restaurent to you manage owner pannel customer pannle customer scan the qr and saw suddenly open your hotel,cafe menu and they are order a food
+      and owner pannel to you saw and confirm the order and these table number ",
     image:
-      "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80",
-    liveLink: "king-cafe-app.vercel.app", // <-- Apna link yahan daalein
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4cPeIlGeiTguCd_xcphqA2XGlqVCNmwhlxkUmHSOAFw&s=10",
+    liveLink: "https://king-cafe-app.vercel.app/", // <-- Apna link yahan daalein
     tech: ["React", "Node.js", "Student Portal"],
   },
   {
