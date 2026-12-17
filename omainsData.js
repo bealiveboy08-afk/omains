@@ -46,8 +46,7 @@ export const portfolioProjects = [
     title: "SAAS - Cafe, restaurent software qr ",
     category: "School Website",
     description:
-      "complete saas cafe , restaurent to you manage owner pannel customer pannle customer scan the qr and saw suddenly open your hotel,cafe menu and they are order a food
-      and owner pannel to you saw and confirm the order and these table number ",
+      "complete saas cafe , restaurent to you manage owner pannel customer pannle customer scan the qr and saw suddenly open your hotel,cafe menu and they are order a food and owner pannel to you saw and confirm the order and these table number",
     image:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4cPeIlGeiTguCd_xcphqA2XGlqVCNmwhlxkUmHSOAFw&s=10",
     liveLink: "https://king-cafe-app.vercel.app/", // <-- Apna link yahan daalein
