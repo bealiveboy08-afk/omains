@@ -49,7 +49,7 @@ export const portfolioProjects = [
       "Complete school management website with online admission forms, student attendance dashboard, fee receipts, exam results, and parent notice board.",
     image:
       "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80",
-    liveLink: "https://your-school-project-link.com", // <-- Apna link yahan daalein
+    liveLink: "king-cafe-app.vercel.app", // <-- Apna link yahan daalein
     tech: ["React", "Node.js", "Student Portal"],
   },
   {
