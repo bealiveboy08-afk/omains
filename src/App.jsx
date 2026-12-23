@@ -13,7 +13,7 @@ export default function App() {
   return (
     <>
       <header className="nav">
-        <NavLink to="/" className="logo">OMAINS</NavLink>
+        <NavLink to="/" className="logo" aria-label="OMAINS home"><img src="/logo.png" alt="OMAINS" width="130" height="24" /></NavLink>
         <button className="burger" onClick={() => setMenu(!menu)}>☰</button>
         <nav className={menu ? "open" : ""}>
           {LINKS.map(([to, n]) => <NavLink key={to} to={to} end={to === "/"}>{n}</NavLink>)}
@@ -29,7 +29,7 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
-      <footer className="foot">© {new Date().getFullYear()} OMAINS. Sab adhikar surakshit.</footer>
+      <footer className="foot"><img src="/logo.png" alt="OMAINS" className="flogo" width="110" height="20" /><br />© {new Date().getFullYear()} OMAINS. All rights reserved.</footer>
       <a className="wa-fab" href={WA_LINK()} target="_blank" rel="noreferrer">WhatsApp</a>
     </>
   );
