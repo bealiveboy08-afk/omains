@@ -1,0 +1,38 @@
+OMAINS 3-MINUTE VIDEO - VOICEOVER SCRIPT (12 scenes x 15 seconds)
+Open public/omains-video.html in Chrome, start screen recording, then read the script scene by scene.
+
+[0:00-0:15] SCENE 1 - OMAINS logo and tagline
+Welcome to OMAINS. We are a software technology company. We build websites, mobile apps, SaaS products and AI solutions that help your business grow in the digital world.
+
+[0:15-0:30] SCENE 2 - The world going digital
+Today the world is going digital. Shops, restaurants, gyms, hotels and fashion brands are all moving online. Customers search on their phones first, so every business needs a strong online presence.
+
+[0:30-0:45] SCENE 3 - Websites and mobile apps
+We build fast, secure and beautiful websites and mobile apps. They work perfectly on laptops and phones, and give your customers a smooth experience from the first click.
+
+[0:45-1:00] SCENE 4 - Blinkit-style delivery
+Want a quick delivery app like Blinkit, Zomato or Swiggy for your own city? We build it. Customers place orders, shops pack them, delivery partners bring them home, and you run the whole platform.
+
+[1:00-1:15] SCENE 5 - Clothing brand store
+Own a clothing brand? We create your online store where customers browse products, add to cart, pay online and place orders easily, so your sales keep growing.
+
+[1:15-1:30] SCENE 6 - Gym
+For gyms, we build complete management systems. Member check-in, class booking, fee reminders and payments, all in one simple app.
+
+[1:30-1:45] SCENE 7 - Cafes and hotels
+For cafes and hotels, we create digital menus, QR ordering, table booking and room booking, so your customers are served faster and happier.
+
+[1:45-2:00] SCENE 8 - SaaS and programming
+Have a software idea? We turn it into a real SaaS product with custom programming, dashboards, user accounts and billing, ready to scale as you grow.
+
+[2:00-2:15] SCENE 9 - QR systems
+We also build smart QR systems. One scan opens the menu, takes payment or books a service. It is quick, easy and modern.
+
+[2:15-2:30] SCENE 10 - Affordable price and growth
+And the best part: all this at an affordable price. When you add the right system to your business, your customers grow, your sales grow, and your business grows.
+
+[2:30-2:45] SCENE 11 - Promise
+This is our promise. We will always stand with your business, and we will take it even further, step by step.
+
+[2:45-3:00] SCENE 12 - WhatsApp call to action
+So get ready, and take your business forward. Message us on WhatsApp at 7340292864. OMAINS. Let's grow together.
